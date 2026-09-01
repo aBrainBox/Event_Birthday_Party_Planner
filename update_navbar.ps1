@@ -33,7 +33,7 @@ $newNavbar = @"
                 <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
                     <button id="themeToggle" class="btn btn-link text-gold p-0 text-decoration-none"><i data-lucide="moon"></i></button>
                     <button id="rtlToggle" class="btn btn-link text-gold p-0 text-decoration-none"><i data-lucide="arrow-left-right"></i></button>
-                    <a href="login.html" class="btn btn-primary-luxury">Client Login</a>
+                    <a href="login.html" class="btn btn-primary-luxury px-3 py-1" style="font-size: 0.75rem;">Client Login</a>
                 </div>
             </div>
         </div>

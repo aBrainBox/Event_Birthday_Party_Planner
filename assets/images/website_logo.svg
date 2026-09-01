@@ -1,14 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
   <defs>
-    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F2DCA2" />
-      <stop offset="100%" stop-color="#D4AF37" />
+    <linearGradient id="luxGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C5A059" />
+      <stop offset="25%" stop-color="#E2C792" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="75%" stop-color="#F3E5AB" />
+      <stop offset="100%" stop-color="#8A662B" />
     </linearGradient>
   </defs>
-  <!-- Background is transparent -->
+
+  <!-- Sleek Luxury Diamond -->
+  <path d="M 20 40 L 100 40 L 60 95 Z" fill="none" stroke="url(#luxGold)" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 20 40 L 40 25 L 80 25 L 100 40" fill="none" stroke="url(#luxGold)" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 40 25 L 60 40 L 80 25" fill="none" stroke="url(#luxGold)" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 60 40 L 60 95" stroke="url(#luxGold)" stroke-width="3" stroke-linecap="round" />
   
-  <!-- Letter L -->
-  <path d="M25 20 L32 20 L32 73 L48 73 L48 80 L25 80 Z" fill="url(#goldGradient)" />
-  <!-- Letter E -->
-  <path d="M52 20 L75 20 L75 27 L59 27 L59 46 L72 46 L72 53 L59 53 L59 73 L75 73 L75 80 L52 80 Z" fill="url(#goldGradient)" />
+  <path d="M 40 40 L 60 95" stroke="url(#luxGold)" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 80 40 L 60 95" stroke="url(#luxGold)" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Subtle Sparkles -->
+  <circle cx="85" cy="20" r="2" fill="url(#luxGold)" />
+  <circle cx="25" cy="55" r="1.5" fill="url(#luxGold)" />
 </svg>

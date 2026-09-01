@@ -112,6 +112,10 @@ a:hover {
   color: var(--champagne-gold);
 }
 
+[data-theme="light"] .text-gold {
+  color: #8c6b14 !important; /* Darker gold for better contrast on bright backgrounds */
+}
+
 /* Brand name: consistent size across navbar, footer, auth & dashboard */
 .brand-name {
   font-size: 1.5rem !important;
@@ -744,7 +748,11 @@ a:hover {
 
 [data-theme="light"] .hero-section .text-ivory,
 [data-theme="light"] .hero-section .lead,
-[data-theme="light"] .hero-section p {
+[data-theme="light"] .hero-section p:not(.text-dark) {
+  color: #FDFAF2 !important;
+}
+
+html:not([data-theme="light"]) .hero-section p.text-dark {
   color: #FDFAF2 !important;
 }
 
